@@ -100,10 +100,11 @@ jobs:
       - name: Verify Build Output
         run: test -s blog/index.html
 
-      # CloudFront serves the bucket root. New files go up before old ones are removed,
-      # so pages never point at assets that are already gone.
+      # CloudFront serves the bucket root. New files go up before old ones are removed.
       - name: Upload Astro Build Output to S3 Bucket
         run: aws s3 sync blog/ s3://${{ secrets.S3_BUCKET_NAME }}/
 
+      # Content-hashed _astro/ assets are kept: CloudFront may serve cached HTML that
+      # still references the previous build's assets for up to a day.
       - name: Remove Stale Files from S3 Bucket
-        run: aws s3 sync blog/ s3://${{ secrets.S3_BUCKET_NAME }}/ --delete
+        run: aws s3 sync blog/ s3://${{ secrets.S3_BUCKET_NAME }}/ --delete --exclude "_astro/*"
