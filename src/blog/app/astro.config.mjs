@@ -10,5 +10,9 @@ export default defineConfig({
 	site: 'https://ted.mccormickhub.com/',
 	integrations: [mdx(), sitemap()],
 	output: 'static',
+	redirects: {
+		// Original slug of the harpin post; keep shared links working.
+		'/blog/harpin-ai-update': '/blog/harpin-ai-updated-by-the-ai',
+	},
 	outDir: '../../../blog',
 });

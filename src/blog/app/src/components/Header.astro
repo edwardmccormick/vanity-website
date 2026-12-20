@@ -3,11 +3,7 @@ const { pathname } = Astro.url;
 const isHome = pathname === '/' || pathname === '/index.html';
 const isResume = pathname === '/resume' || pathname.startsWith('/resume/');
 const isProjects = pathname === '/projects' || pathname.startsWith('/projects/');
-const isContact =
-	pathname === '/contact' ||
-	pathname.startsWith('/contact/') ||
-	pathname === '/thankyou' ||
-	pathname.startsWith('/thankyou/');
+const isContact = pathname === '/contact' || pathname.startsWith('/contact/');
 const isBlog = pathname === '/blog' || pathname.startsWith('/blog/');
 ---
 
@@ -120,7 +116,7 @@ const isBlog = pathname === '/blog' || pathname.startsWith('/blog/');
 							<span class="sr-only">Open contact list</span>
 							<img
 								class="h-8 w-8 rounded-full"
-								src="/img/tedProfilePicture.jpg"
+								src="/img/ted-headshot.jpg"
 								alt="A profile picture of Edward C. &quot;Ted&quot; McCormick"
 							/>
 						</button>
@@ -174,26 +170,24 @@ const isBlog = pathname === '/blog' || pathname.startsWith('/blog/');
 							target="_blank"
 							>Cell: (210) 823-6753</a
 						>
-						<button
-							class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-300 hover:text-black tooltip"
+						<a
+							href="mailto:ted@mccormickhub.com"
+							class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-300 hover:text-black"
 							role="menuitem"
 							tabindex="-1"
 							id="user-menu-item-3"
-							onclick="copyEmail()"
-							onmouseout="outFunc(this)"
+							>ted@mccormickhub.com</a
 						>
-							<span class="tooltiptext" id="emailTooltip">Copy to clipboard</span>nickname.lastname@gmail.com
-						</button>
 						<button
+							type="button"
 							class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-300 hover:text-black tooltip"
 							role="menuitem"
 							tabindex="-1"
 							id="user-menu-item-4"
-							onclick="copyEmailSecure()"
+							onclick="copyEmail(this)"
 							onmouseout="outFunc(this)"
 						>
-							<span class="tooltiptext" id="secureEmailTooltip">Copy to clipboard</span
-							>nickname.lastname@protonmail.com
+							<span class="tooltiptext">Copy to clipboard</span>Copy email address
 						</button>
 					</div>
 				</div>

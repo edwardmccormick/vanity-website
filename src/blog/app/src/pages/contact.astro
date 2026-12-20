@@ -8,10 +8,9 @@ import Header from '../components/Header.astro';
 <html lang="en">
 	<head>
 		<BaseHead
-			title="Email Ted McCormick, DevOps Engineer and Software Developer"
-			description="This is the 'contact me' page from the personal homepage and/or professional website for Edward C. 'Ted' McCormick, a software developer, DevOps Engineer, and Cloud Architect."
+			title="Contact Ted McCormick | Principal Site Reliability Engineer"
+			description="How to reach Edward C. 'Ted' McCormick, a principal site reliability engineer at harpin AI focused on AWS, Kubernetes, observability, and AI-enabled platform engineering."
 		/>
-		<script src="/js/contact.js" is:inline></script>
 	</head>
 	<body class="min-h-screen">
 		<Header />
@@ -27,87 +26,31 @@ import Header from '../components/Header.astro';
 					</div>
 				</div>
 				<div class="m-4 min-h-min">
-					<h1>Contact Me:</h1>
-					<form method="POST" action="https://api.mccormickhub.com/contact">
-						<div class="flex flex-wrap m-0 p-0">
-							<div id="alert" class="mb-4 w-full lg:w-1/4 pr-4 pl-4">
-								<label for="email">Email address</label>
-								<input
-									type="email"
-									class="block appearance-none w-full py-1 px-2 mb-1 text-base leading-normal bg-white text-gray-800 border border-gray-200 rounded"
-									id="email"
-									name="email"
-									placeholder="name@example.com"
-								/>
-								<small id="emailHelp" class="block mt-1 text-gray-700"
-									>You will receive an automated reply, and then a personal reply. I do not collect or keep
-									email addresses.</small
-								>
-							</div>
-							<br />
-
-							<div class="mb-4 w-full md:w-1/2 pr-4 pl-4 lg:w-1/4">
-								<label for="name">Your name?</label>
-								<input
-									type="text"
-									class="block appearance-none w-full py-1 px-2 mb-1 text-base leading-normal bg-white text-gray-800 border border-gray-200 rounded"
-									name="name"
-									id="name"
-									placeholder="Your name here."
-								/>
-							</div>
-							<div class="mb-4 w-full md:w-1/2 pr-4 pl-4 lg:w-1/4">
-								<label for="source">Reason for your contact</label>
-								<select
-									class="block appearance-none w-full py-1 px-2 mb-1 text-base leading-normal bg-white text-gray-800 border border-gray-200 rounded"
-									id="source"
-									name="source"
-								>
-									<option value="Resume or Application Follow Up">You submitted a resume or application</option>
-									<option value="Found through LinkedIn">LinkedIn</option>
-									<option value="Visited Website" selected>Visited Site and wanted to contact</option>
-									<option value="Let's Collaborate">I would like to collaborate with you</option>
-									<option value="Codeup Referral">Codeup Website</option>
-									<option value="Other Social Media">Other Social Media</option>
-									<option value="Other">Other</option>
-								</select>
-							</div>
-
-							<br />
-
-							<div class="mb-4 w-full md:w-1/2 pr-4 pl-4 lg:w-1/4">
-								<label for="phone">Contact number?</label>
-								<input
-									type="text"
-									class="block appearance-none w-full py-1 px-2 mb-1 text-base leading-normal bg-white text-gray-800 border border-gray-200 rounded"
-									name="phone"
-									id="phone"
-									placeholder="(555) 555-555"
-									pattern="^[+]?[1]?[\s]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$"
-								/>
-							</div>
-							<div class="mb-4 w-full">
-								<label for="bodytext">Message</label>
-								<textarea
-									class="block appearance-none w-full py-1 px-2 mb-1 text-base leading-normal bg-white text-gray-800 border border-gray-200 rounded"
-									id="bodytext"
-									rows="5"
-									placeholder="Body of message here."
-									name="bodtext"
-								></textarea>
-							</div>
-
-							<div class="w-full flex flex-row justify-end">
-								<button
-									type="submit"
-									id="contactButton"
-									class="w-full sm:w-auto align-middle text-center select-none border font-normal whitespace-no-wrap rounded no-underline bg-gray-600 text-white hover:bg-gray-700 p-4 leading-tight text-xl m-3 duration-500"
-								>
-									<span>Contact/Submit</span>
-								</button>
-							</div>
-						</div>
-					</form>
+					<h1 class="text-4xl text-blue-900">Contact Me</h1>
+					<p class="mt-3 text-lg">
+						Email is the best way to reach me, and it comes straight to my inbox:
+						<a class="text-blue-600 hover:underline" href="mailto:ted@mccormickhub.com">ted@mccormickhub.com</a>
+					</p>
+					<div class="flex flex-row flex-wrap">
+						<a
+							href="mailto:ted@mccormickhub.com"
+							class="rounded bg-gray-600 text-white hover:bg-gray-700 p-4 text-xl m-3 duration-500"
+							>Email me</a
+						>
+						<button
+							type="button"
+							class="rounded bg-gray-600 text-white hover:bg-gray-700 p-4 text-xl m-3 duration-500 tooltip"
+							onclick="copyEmail(this)"
+							onmouseout="outFunc(this)"
+						>
+							<span class="tooltiptext">Copy to clipboard</span>Copy address
+						</button>
+					</div>
+					<p class="mt-3">
+						You can also find me on
+						<a class="text-blue-600 hover:underline" href="https://www.linkedin.com/in/ted-mccormick/">LinkedIn</a>
+						and <a class="text-blue-600 hover:underline" href="https://github.com/edwardmccormick">GitHub</a>.
+					</p>
 				</div>
 			</div>
 		</main>

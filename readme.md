@@ -50,7 +50,7 @@ This copies:
 - The site is static and designed for S3/CloudFront hosting.
 - `infrastructure/static-website-cloudformation.yaml` provisions AWS resources.
 - GitHub Actions in `.github/workflows/pipeline.yaml` builds pull requests and configured branch pushes with Node 24. Only pushes to `main` deploy, after the build succeeds.
-- Astro writes the complete site to the root `blog/` directory, including its own `blog/` route directory. Upload this output to the S3 `/ted` prefix (CloudFront's origin path), not `/ted/blog`.
+- Astro writes the complete site to the root `blog/` directory, including its own `blog/` route directory. CI syncs this output to the root of the S3 bucket (CloudFront serves the bucket root) with `--delete`, so anything not in the build is removed from the live site (except content-hashed `_astro/` assets, which cached pages may still reference).
 - You can also deploy manually by uploading the generated static output to S3.
 
 ## Migration Status
@@ -59,7 +59,6 @@ This copies:
 - Remaining legacy HTML can be migrated incrementally without breaking the live site.
 
 ## TODO
-- [ ] Capture SES + API Gateway contact workflow as IaC.
 - [ ] Blue/Green pipeline example.
 - [ ] Finish migrating remaining legacy HTML pages (if desired).
 

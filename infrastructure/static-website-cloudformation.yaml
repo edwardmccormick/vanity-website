@@ -3,8 +3,8 @@ Description: >-
   This cloudformation template is designed to create and manage the
   infrastructure of a static, S3 bucket hosted website.  Cloudfront is used to
   manage secure (https) connections and certificates, and could be used for
-  network security or to limit access via WAF.  Eventually there will be an API
-  gateway and at least one lambda in order to process the 'contact-me' page.
+  network security or to limit access via WAF.  The site is served from the
+  bucket root.
 Resources:
   S3BucketForStaticSite:
     Type: 'AWS::S3::Bucket'
@@ -35,7 +35,6 @@ Resources:
         Origins:
           - DomainName: '#{S3_BUCKET_NAME}#.s3-website-us-east-1.amazonaws.com'
             Id: myS3Origin
-            OriginPath: '/ted'
             CustomOriginConfig:
               HTTPPort: '80'
               HTTPSPort: '443'
@@ -44,6 +43,7 @@ Resources:
           Compress: true
           CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6
           OriginRequestPolicyId: 59781a5b-3903-41f3-afcb-af62929ccde1
+          ResponseHeadersPolicyId: eaab4381-ed33-4a86-88ca-d9558dc6cd63
           TargetOriginId: myS3Origin
           ViewerProtocolPolicy: 'redirect-to-https'
         Enabled: 'true'
