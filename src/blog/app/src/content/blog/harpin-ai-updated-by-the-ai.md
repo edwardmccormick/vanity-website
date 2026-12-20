@@ -6,6 +6,8 @@ pubDate: 'Sept 7, 2026'
 heroImage: '../../assets/harpin.png'
 -------------------------------------------
 
+*The views expressed on this post are mine and do not necessarily reflect the views of the Company (harpin AI).*
+
 To begin with, I typed this myself, with my sweaty, greasy, meat fingers. One of the biggest things I've learned to hate about the internet in the past couple of months is people who demand my attention for "this AI thing" when "this AI thing" is just...writing.
 
 I will let ChatGPT (NEVER CLAUDE YOU VERBOSE AND WEIRD VERBAL TICS BASTARD) edit this, but one of my favorite asks during the editing process is, "Maintain my voice - all the weird jokes and asides, all the peculiarities of speech and expression, except where it interferes with my message." I'd like to think that if I had a human editor, they'd approach it the same way.
