@@ -36,7 +36,7 @@ Blog posts live as Markdown/MDX files in `src/Blog/app/src/content/blog/`. The s
 AlpineJS (loaded via CDN in `BaseHead.astro`) handles mobile menus and dropdowns in `Header.astro`. Custom JavaScript in `js/index.js` handles email copy functionality used across pages.
 
 ### Deployment
-Static output syncs to S3 with CloudFront in front. The GitHub Actions pipeline (`.github/workflows/pipeline.yaml`) handles deployment on push to `main`. The pipeline syncs the Astro build output (`/blog/`) to the bucket root with `--delete` (keeping old `_astro/` hashed assets), so files missing from the build are removed from the live site. Infrastructure is defined as CloudFormation in `infrastructure/`.
+Static output syncs to S3 with CloudFront in front. The GitHub Actions pipeline (`.github/workflows/pipeline.yaml`) handles deployment on push to `main`. The pipeline syncs the Astro build output (`/blog/`) to the bucket root with `--delete` (keeping old `_astro/` hashed assets), so files missing from the build are removed from the live site, then invalidates the CloudFront cache. Infrastructure is defined as CloudFormation in `infrastructure/`.
 
 ## Conventions
 
