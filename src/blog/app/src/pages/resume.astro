@@ -8,8 +8,8 @@ import Header from '../components/Header.astro';
 <html lang="en">
 	<head>
 		<BaseHead
-			title="Resume | Ted McCormick | Principal AI Reliability & Quality Engineer"
-			description="Resume for Edward C. 'Ted' McCormick, principal engineer focused on AI reliability, SRE, quality engineering, and platform modernization."
+			title="Resume | Ted McCormick | Principal Site Reliability Engineer"
+			description="Resume for Edward C. 'Ted' McCormick, a principal site reliability engineer at harpin AI focused on AWS, Kubernetes, observability, and AI-enabled platform engineering."
 		/>
 	</head>
 	<body class="min-h-screen">
@@ -17,10 +17,9 @@ import Header from '../components/Header.astro';
 		<main class="max-w-7xl xl:mx-auto">
 			<div class="flex flex-col md:flex-row justify-between">
 				<div class="m-1 p-6 text-center md:text-left">
-					<h1 class="text-xl">Principal AI Reliability &amp; Quality Engineer</h1>
+					<h1 class="text-xl">Principal Site Reliability Engineer</h1>
 					<h4 class="text-lg">
-						This version keeps the site-native resume format, but the content now reflects the current role,
-						responsibilities, and positioning. Download links are still available in the standard formats:
+						The highlights are below. The full version is available to download:
 					</h4>
 					<div class="flex flex-row justify-start">
 						<div class="m-4">
@@ -35,13 +34,6 @@ import Header from '../components/Header.astro';
 								<span class="text-xs text-blue-600 dark:text-blue-500 hover:underline">docx</span></a
 							>
 						</div>
-						<div class="m-4">
-							<a
-								href="https://docs.google.com/document/d/1BEcuxXajt2zVWn9d8TVd8jJxMUu6vME6/edit?usp=sharing&ouid=105982336078488310621&rtpof=true&sd=true"
-								><img class="h-8 inline" src="/img/Docs-icon.svg" alt="" />
-								<span class="text-xs text-blue-600 dark:text-blue-500 hover:underline">Google Doc</span></a
-							>
-						</div>
 					</div>
 				</div>
 			</div>
@@ -50,13 +42,13 @@ import Header from '../components/Header.astro';
 				<h1 class="text-center text-4xl">Edward C. "Ted" McCormick</h1>
 				<br />
 				<br />
-				<h2 class="text-center text-lg"><strong>Principal AI Reliability &amp; Quality Engineer</strong></h2>
+				<h2 class="text-center text-lg"><strong>Principal Site Reliability Engineer</strong></h2>
 				<p class="text-base">
-					Principal reliability engineer who builds SRE disciplines from zero, hardens AI-enabled workflows,
-					and creates deterministic testing and observability patterns for complex production systems in
-					regulated environments. Brings a Naval officer&apos;s operational discipline, a fintech engineer&apos;s
-					quality instincts, and an AI-native development workflow to reliability and modernization work that
-					has to hold up in production.
+					Platform and reliability engineer specializing in AWS, Kubernetes, infrastructure automation, and
+					production systems. Improves complex existing platforms by finding operational weaknesses, building
+					deterministic automation, and increasing reliability without disrupting delivery. Brings a Naval
+					officer&apos;s operational discipline and an AI-native workflow to systems that have to hold up in
+					production.
 				</p>
 
 				<br />
@@ -64,6 +56,7 @@ import Header from '../components/Header.astro';
 				<h5 class="mb-3 text-lg"><strong>Leadership Highlights</strong></h5>
 				<div class="text-left text-base">
 					<ul class="mb-0 list-disc list-inside">
+						<li>Own production infrastructure changes across AWS and Kubernetes at harpin AI.</li>
 						<li>Built the first dedicated SRE function for a high-volume fintech platform.</li>
 						<li>Owned enterprise QA strategy, CI quality gates, and shift-left quality practice.</li>
 						<li>Led security-sensitive incident response and post-incident systemic remediation.</li>
@@ -78,7 +71,44 @@ import Header from '../components/Header.astro';
 				<h5 class="mb-3 text-lg"><strong>Professional Experience</strong></h5>
 
 				<h6 class="text-md text-left">
-					<strong>Platform Engineer - Usio <span class="text-right">October &apos;25 - Present</span></strong>
+					<strong>Principal Site Reliability Engineer - harpin AI <span class="text-right">May &apos;26 - Present</span></strong>
+				</h6>
+				<div class="text-left text-base">
+					<p class="mb-0">
+						Principal platform and reliability engineer for a multi-tenant AWS data platform running
+						Kubernetes services, distributed data processing, PostgreSQL, and Kafka.
+					</p>
+					<br />
+					<ul class="mb-0 list-disc list-inside">
+						<li>
+							Own production changes across AWS and EKS, including Kubernetes and database upgrades,
+							autoscaling, and identity modernization, using Terraform and GitOps workflows.
+						</li>
+						<li>
+							Replatformed observability toward Grafana, VictoriaMetrics, and VictoriaLogs, and redesigned noisy
+							alerting so people are only paged when they can add value.
+						</li>
+						<li>
+							Built an SSO-backed, read-only access path that lets developers and their AI agents investigate
+							production safely.
+						</li>
+						<li>
+							Redesigned a database write path for roughly 3.9x higher throughput while preserving behavior.
+						</li>
+						<li>
+							Built CVEater, an automated vulnerability-remediation pipeline covering more than 100
+							repositories.
+						</li>
+						<li>
+							Helped launch a new application, from greenfield work through productizing an inherited legacy
+							system.
+						</li>
+					</ul>
+					<br />
+				</div>
+
+				<h6 class="text-md text-left">
+					<strong>Platform Engineer - Usio <span class="text-right">October &apos;25 - May &apos;26</span></strong>
 				</h6>
 				<div class="text-left text-base">
 					<p class="mb-0">
@@ -171,11 +201,11 @@ import Header from '../components/Header.astro';
 					<div class="px-1 m-1">GitHub Actions / GitLab CI / Azure DevOps / Jenkins</div>
 					<div class="px-1 m-1">Kubernetes / Helm / ArgoCD / Docker</div>
 					<div class="px-1 m-1">SLOs / SLIs / Incident Response / Runbooks</div>
-					<div class="px-1 m-1">Observability / Logging / Metrics / Latency Diagnostics</div>
+					<div class="px-1 m-1">Grafana / VictoriaMetrics / Prometheus / CloudWatch</div>
 					<div class="px-1 m-1">Deterministic Integration Testing / Contract Testing</div>
 					<div class="px-1 m-1">Performance Benchmarking / Quality Gates / SonarQube / Mend</div>
 					<div class="px-1 m-1">Go / PowerShell / Bash / TypeScript / Python / .NET / SQL / Java</div>
-					<div class="px-1 m-1">Kafka / MSSQL / Aurora PostgreSQL / Snowflake</div>
+					<div class="px-1 m-1">Kafka / MSSQL / Aurora PostgreSQL / Snowflake / EMR</div>
 					<div class="px-1 m-1">AI Evaluation Workflows</div>
 					<div class="px-1 m-1">Claude Code / Copilot / Codex CLI</div>
 				</div>

@@ -1,6 +1,6 @@
 ---
 
-title: "Four Months at harpin - A Retrospective: It''s the people, stupid"
+title: "Four Months at harpin - A Retrospective: It's the people, stupid"
 description: 'A quick blog post about my first four-ish months at harpin AI as their Principal SRE'
 pubDate: 'Sept 7, 2026'
 heroImage: '../../assets/harpin.png'

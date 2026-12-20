@@ -7,14 +7,16 @@ function copyThis() {
     navigator.clipboard.writeText(this.value)
 }
 
-function copyEmail() {
-    navigator.clipboard.writeText("ted.mccormick+website@gmail.com")
-    document.getElementById("emailTooltip").innerHTML = "Copied \"ted.mccormick+website@gmail.com\" to clipboard!"
-}
+const CONTACT_EMAIL = "ted@mccormickhub.com";
 
-function copyEmailSecure() {
-    navigator.clipboard.writeText("ted.mccormick+website@protonmail.com")
-    document.getElementById("secureEmailTooltip").innerHTML = "Copied \"ted.mccormick+website@protonmail.com\" to clipboard!"
+async function copyEmail(button) {
+    const tooltip = button.querySelector(".tooltiptext");
+    try {
+        await navigator.clipboard.writeText(CONTACT_EMAIL);
+        tooltip.textContent = `Copied ${CONTACT_EMAIL}!`;
+    } catch {
+        tooltip.textContent = `Couldn't copy - it's ${CONTACT_EMAIL}`;
+    }
 }
 
 function outFunc(x) {
